@@ -102,4 +102,4 @@ Abre tu navegador y navega a: http://localhost:5173/
 
 
 ## Enlace del video
-[Explicacion del codigo]()
+[Explicacion del codigo](https://youtu.be/uwJWTTVw604)
