@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">  
+<head>
+    
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Food Store - Catálogo</title> 
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>🍔 Food Store</h1>  
+            </div>
+            <div class="nav-links">
+                <a href="/src/pages/store/home/home.html" class="active">Inicio</a>
+                <a href="/src/pages/store/cart/cart.html" class="cart-link">
+                     Carrito <span id="cartCount" class="cart-count">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <div class="catalogo-container">
+            <aside class="filtros-sidebar">
+                <h3>Categorías</h3>
+                <!-- Aquí se cargarán dinámicamente las categorías -->
+                <div id="categoriesList" class="categories-list"></div>
+            </aside>
+
+            <div class="contenido-principal">
+                <div class="search-section">
+                    <input type="text" id="searchInput" placeholder="🔍 Buscar productos por nombre..." class="search-input">
+                </div>
+
+                <!-- Contenedor de productos (se llena con JS) -->
+                <div id="productsContainer" class="products-grid"></div>
+                <!-- Mensaje cuando no hay resultados -->
+                <div id="noResults" class="no-results" style="display: none;">
+                    <p>No se encontraron productos que coincidan con tu búsqueda.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Notificación -->
+    <div id="toast" class="toast" style="display: none;">
+        <span id="toastMessage"></span>
+    </div>
+
+    <!-- Cargamos el archivo TypeScript compilado -->
+    <script type="module" src="./home.ts"></script>
+</body>
+</html>

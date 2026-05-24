@@ -1,17 +1,26 @@
-<!doctype html>
-<html lang="en">
-
+<!DOCTYPE html>
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vite + TS</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Store</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
 </head>
-
 <body>
-  <script>
-    window.location.href = 'src/pages/auth/login/login.html'
-  </script>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>🍔 Food Store</h1>
+            </div>
+            <div class="nav-links">
+                <a href="/src/pages/store/home/home.html">Ir a la Tienda</a>
+            </div>
+        </nav>
+    </header>
+    <main style="text-align: center; padding: 3rem;">
+        <h2>Bienvenido a Food Store</h2>
+        <p>Tu tienda de comida favorita</p>
+        <a href="/src/pages/store/home/home.html" style="display: inline-block; margin-top: 1rem; padding: 0.8rem 1.5rem; background-color: #ff6b35; color: white; text-decoration: none; border-radius: 5px;">Ver productos</a>
+    </main>
 </body>
-
 </html>

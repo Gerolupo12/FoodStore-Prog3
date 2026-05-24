@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Store - Mi Carrito</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Food Store</h1>
+            </div>
+            <div class="nav-links">
+                <a href="/src/pages/store/home/home.html">Inicio</a>
+                <a href="/src/pages/store/cart/cart.html" class="active">Carrito</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="cart-container">
+            <h2> Mi Carrito de Compras</h2>
+            
+            <!-- Contenedor donde se mostrarán los items del carrito -->
+            <div id="cartContent" class="cart-content"></div>
+            
+            <!-- Mensaje cuando el carrito está vacío -->
+            <div id="emptyCart" class="empty-cart" style="display: none;">
+                <p>Tu carrito está vacío</p>
+                <p>¡Agrega algunos productos deliciosos!</p>
+                <a href="/src/pages/store/home/home.html" class="continue-shopping">Continuar comprando</a>
+            </div>
+            
+            <!-- Resumen de la compra (se muestra solo si hay items) -->
+            <div id="cartSummary" class="cart-summary" style="display: none;">
+                <div class="summary-details">
+                    <h3>Resumen de la compra</h3>
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span> Total:</span>
+                        <span id="total">$0.00</span>
+                    </div> 
+                </div>
+                <div class="cart-actions">
+                    <button id="clearCartBtn" class="clear-cart-btn">🗑️ Vaciar Carrito</button>
+                    <button id="checkoutBtn" class="checkout-btn" disabled>✅ Proceder al Pago</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Notificación toast -->
+    <div id="toast" class="toast" style="display: none;">
+        <span id="toastMessage"></span>
+    </div>
+
+    <script type="module" src="./cart.ts"></script>
+</body>
+</html>
